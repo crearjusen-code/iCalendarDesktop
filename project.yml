@@ -1,0 +1,20 @@
+name: iCalendarDesktop
+options:
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.example.iCalendarDesktop
+    SWIFT_VERSION: 5.0
+targets:
+  iCalendarDesktop:
+    type: application
+    platform: iOS
+    sources: [iCalendarDesktop]
+    settings:
+      base:
+        INFOPLIST_KEY_CFBundleDisplayName: iCalendar Desktop
+        INFOPLIST_KEY_NSCalendarsUsageDescription: iCalendar Desktop 需要读取你的日历来显示日程。
+        INFOPLIST_KEY_UIRequiresFullScreen: YES
+        TARGETED_DEVICE_FAMILY: "2"
+
